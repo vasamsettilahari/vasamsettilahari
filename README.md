@@ -1,11 +1,11 @@
 # Hi 👋, I'm Lahari Vasamsetti
 
 ## 👩‍💻 About Me
-- 🎓 B.Tech Student
+- 🎓 Degree Student
 - 🌱 Learning MERN Stack
 - 💻 Solving LeetCode Problems
 - 🐍 Python Programmer
-- 🚀 Building Web Applications
+- 🚀 Passionate about Web Development
 
 ## 🛠 Skills
 - HTML
@@ -16,11 +16,15 @@
 - Express.js
 - MongoDB
 - Python
-- Git
-- GitHub
+- Git & GitHub
 
 ## 📂 Projects
 - 🍔 Food Delivery App (MERN Stack)
+
+## 🎯 Goals
+- Become a Full Stack MERN Developer
+- Improve Problem Solving Skills
+- Build Real-World Projects
 
 ## 📫 Connect with Me
 - GitHub: https://github.com/vasamsettilahari

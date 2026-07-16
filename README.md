@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hi 👋, I'm Lahari Vasamsetti
 
-<!--
-**vasamsettilahari/vasamsettilahari** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 👩‍💻 About Me
+- 🎓 B.Tech Student
+- 🌱 Learning MERN Stack
+- 💻 Solving LeetCode Problems
+- 🐍 Python Programmer
+- 🚀 Building Web Applications
 
-Here are some ideas to get you started:
+## 🛠 Skills
+- HTML
+- CSS
+- JavaScript
+- React
+- Node.js
+- Express.js
+- MongoDB
+- Python
+- Git
+- GitHub
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📂 Projects
+- 🍔 Food Delivery App (MERN Stack)
+
+## 📫 Connect with Me
+- GitHub: https://github.com/vasamsettilahari
